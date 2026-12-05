@@ -187,3 +187,9 @@ MCP 使用[官方 Python SDK 的 v1 系列](https://github.com/modelcontextproto
 插件测试另覆盖 Windows PowerShell 5.1 脚本解析、不同工作目录与中文配置路径下的真实 stdio 握手、经验指南调用和启动失败提示。缺少或移动运行环境时，会直接提示重跑安装脚本，不向 MCP stdout 写入普通日志。
 
 `smoke_native.py` 生成未发布的测试副本，其中包含合成测试音效；不要把它当作正式成品。
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)

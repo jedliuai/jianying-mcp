@@ -192,4 +192,4 @@ MCP 使用[官方 Python SDK 的 v1 系列](https://github.com/modelcontextproto
 
 <!-- jedliuai-footer -->
 由 **[杰德Jed](https://jedliuai.com/)**（Jed Liu）维护 · 用 AI 重构工作、生活与创作。<br />
-[全部开源项目](https://jedliuai.com/open-source/) · [GitHub](https://github.com/jedliuai) · [YouTube](https://www.youtube.com/@jedliuai)
+[这个项目的介绍](https://jedliuai.com/lab/jianying-mcp/) · [全部开源项目](https://jedliuai.com/open-source/) · [GitHub](https://github.com/jedliuai) · [YouTube](https://www.youtube.com/@jedliuai)
